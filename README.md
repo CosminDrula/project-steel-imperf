@@ -1,6 +1,7 @@
 # Cuvant înainte
 Acest proiect a fost realizat pentru laboratorul de Rețele Neuronale și Logică Fuzzy la [FACE](https://ace.ucv.ro/)
-![PLACEHOLDER_IMAGE](https://ace.ucv.ro/images/header/logo_ace.png)  
+<img width="409" height="91" alt="ACE_Logo" src="https://github.com/user-attachments/assets/740ad4e4-fe36-4060-bd4f-371c1d686f40" />
+
 Proiect realizat de Dumitrescu Denisa și Drulă Andrei Cosmin.
 # Descriere           
 Scopul acestui program este clasificarea imperfecțiunilor de suprafață ale oțelului laminat.
