@@ -1,4 +1,4 @@
-# Cuvant înainte
+# Cuvânt înainte
 Acest proiect a fost realizat pentru laboratorul de Rețele Neuronale și Logică Fuzzy la [FACE](https://ace.ucv.ro/)
 <img width="409" height="91" alt="ACE_Logo" src="https://github.com/user-attachments/assets/740ad4e4-fe36-4060-bd4f-371c1d686f40" />
 
@@ -8,7 +8,7 @@ Scopul acestui program este clasificarea imperfecțiunilor de suprafață ale o�
 
 Acest proiect este o aplicație de viziune artificială (Computer Vision) scrisă în Python, care antrenează o rețea neuronală convoluțională (CNN) folosind **TensorFlow/Keras** pentru a detecta și clasifica automat 6 tipuri de defecte ale suprafețelor metalice. Proiectul include atât pipeline-ul de antrenare și evaluare a modelului, cât și o interfață grafică (GUI) realizată cu **Tkinter** pentru testarea rapidă a imaginilor noi.
 
-Dataset-ul utilizat pentru antrenarea si validarea modelului: [NEU Surface Defect Database](https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database) pe Kaggle.
+Dataset-ul utilizat pentru antrenarea și validarea modelului: [NEU Surface Defect Database](https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database) pe Kaggle.
 
 ---
 
