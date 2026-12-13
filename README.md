@@ -1,12 +1,67 @@
-[DISCLAIMER] 
-
-        This is a project made for the Neural Networks & Fuzzy Logic Course at [FACE](https://ace.ucv.ro/)
+# Cuvant inainte
+Acest proiect a fost realizat pentru laboratorul de Retele Neuronale si Logica Fuzzy la [FACE](https://ace.ucv.ro/)
         
-[Description]            
-The aim of this program is the classification of imperfections on the surface of laminated steel.
-Training data used is the [NEU Surface Defect Database](https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database) on Kaggle.
+# Descriere           
+Scopul acestui program este clasificarea imperfectiunilor de suprafata ale otelului laminat.
+Dataset-ul utilizat pentru antrenarea si validarea modelului: [NEU Surface Defect Database](https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database) on Kaggle.
+Acest proiect este o aplicație de viziune artificială (Computer Vision) scrisă în Python, care antrenează o rețea neuronală convoluțională (CNN) folosind **TensorFlow/Keras** pentru a detecta și clasifica automat 6 tipuri de defecte ale suprafețelor metalice. Proiectul include atât pipeline-ul de antrenare și evaluare a modelului, cât și o interfață grafică (GUI) realizată cu **Tkinter** pentru testarea rapidă a imaginilor noi.
 
-[AI Use]
- PLACEHOLDER TEXT
+# Declarație privind utilizarea Inteligenței Artificiale
+În dezvoltarea acestui proiect au fost utilizate instrumente de Inteligență Artificială generativă pentru:
+* Asistență în scrierea, structurarea și comentarea codului Python;
+* Optimizarea arhitecturii rețelei neuronale și a interfeței grafice Tkinter;
+
+Toate fragmentele de cod și configurațiile au fost revizuite, testate și validate manual pentru a asigura funcționarea corectă pe setul de date specificat.
+
+---
+
+## Arhitectura modelului
+
+Programul este împărțit în două componente(programe) principale:
+
+1. **Antrenarea și Evaluarea Modelului (`train`):**
+   * **Suport GPU:** Detectează automat plăcile video compatibile și activează creșterea dinamică a memoriei (`memory_growth`).
+   * **Împărțirea Datelor:** Setul de date este împărțit automat în **64% Antrenare**, **16% Validare** și **20% Testare** (imagini redimensionate la `224x224` pixeli).
+   * **Augmentare & Arhitectură CNN:** Utilizează augmentare în timp real (`RandomFlip`, `RandomRotation`), normalizare (`Rescaling`), 3 blocuri convoluționale (`Conv2D` + `MaxPooling2D`), un strat dens cu `Dropout(0.5)` pentru prevenirea supra-învățării (overfitting) și ieșire `Softmax`.
+   * **Optimizare:** Folosește optimizatorul `Adam` (`lr=0.001`), funcția de pierdere `SparseCategoricalCrossentropy` și `EarlyStopping` (oprește antrenarea dacă acuratețea pe validare nu crește timp de 8 epoci).
+   * **Metrici & Export:** Generează grafice pentru evoluția acurateței/erorii, afișează raportul de clasificare și matricea de confuzie, apoi salvează modelul antrenat în formatul `model_defecte.keras`.
+
+2. **Interfața Grafică pentru Predicții (`GUI`):**
+   * Încarcă modelul salvat (`model_defecte.keras`).
+   * Permite utilizatorului să selecteze o imagine locală (`.jpg`, `.jpeg`, `.png`) și afișează clasa prezisă alături de procentul de încredere.
+
+### Clasele de defecte recunoscute
+Modelul clasifică imaginile în următoarele 6 categorii (specifice setului de date NEU Surface Defect):
+* `crazing` (fisuri fine / rețea de crăpături)
+* `inclusion` (incluziuni)
+* `patches` (pete / zone neuniforme)
+* `pitted_surfaces` (suprafețe cu ciupituri / coroziune punctuală)
+* `rolled_in_scale` (țunder laminat)
+* `scratches` (zgârieturi)
+
+---
+
+## Cerințe și Setare (Setup)
+
+### 1. Cerințe de sistem
+* **Python:** versiunea `3.9` – `3.11` (recomandat pentru compatibilitate optimă cu TensorFlow)
+* *(Opțional)* Placă video NVIDIA cu drivere CUDA și cuDNN instalate pentru accelerarea antrenării. Timp de antrenare mediu: 30 minute - 1 ora.
+
+### 2. Structura directoarelor
+Pentru ca scriptul de antrenare să funcționeze corect, asigură-te că ai folderul cu imaginile organizat pe subfoldere (câte unul pentru fiecare clasă), în același director cu scriptul Python:
+
+```text
+nume-proiect/
+│
+├── main.py                     # Scriptul principal (antrenare + GUI)
+├── model_defecte.keras         # Generat automat după antrenare 
+└── Metal_Imperfections/        # Setul de date
+    ├── crazing/
+    ├── inclusion/
+    ├── patches/
+    ├── pitted_surfaces/
+    ├── rolled_in_scale/
+    └── scratches/
+
 
 ![PLACEHOLDER_IMAGE](https://imgur.com/3HXwJnl.png)
