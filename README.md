@@ -67,5 +67,6 @@ folder-proiect/
     ├── rolled_in_scale/
     └── scratches/
 ```
-Setul de date preprocesat și aranjat în foldere poate fi obținut [Aici (Drive)](https://drive.google.com/file/d/19mPy8MfuBJrT_k_FxIozPCgWbUyMuY1x/view?usp=drive_link) .
+Setul de date preprocesat și aranjat în foldere poate fi obținut [Aici (25MB, Drive)](https://drive.google.com/file/d/19mPy8MfuBJrT_k_FxIozPCgWbUyMuY1x/view?usp=drive_link) .
+Un model deja antrenat poate fi obținut [Aici (200MB, Drive)](https://drive.google.com/file/d/1_aeseHMHpOH9lQT0YthwHrKj7HyUirJS/view?usp=sharing) .
 
