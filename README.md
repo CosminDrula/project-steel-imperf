@@ -55,7 +55,7 @@ Modelul clasifică imaginile în următoarele 6 categorii (specifice setului de 
 Pentru ca scriptul de antrenare să funcționeze corect, asigură-te că ai folderul cu imaginile organizat pe subfoldere (câte unul pentru fiecare clasă), în același director cu scriptul Python:
 
 ```text
-nume-proiect/
+folder-proiect/
 │
 ├── main.py                     # Scriptul principal (antrenare + GUI)
 ├── model_defecte.keras         # Generat automat după antrenare 
