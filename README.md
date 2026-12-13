@@ -1,10 +1,14 @@
-# Cuvant inainte
-Acest proiect a fost realizat pentru laboratorul de Retele Neuronale si Logica Fuzzy la [FACE](https://ace.ucv.ro/)
+# Cuvant înainte
+Acest proiect a fost realizat pentru laboratorul de Rețele Neuronale și Logică Fuzzy la [FACE](https://ace.ucv.ro/)
         
 # Descriere           
-Scopul acestui program este clasificarea imperfectiunilor de suprafata ale otelului laminat.
-Dataset-ul utilizat pentru antrenarea si validarea modelului: [NEU Surface Defect Database](https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database) on Kaggle.
+Scopul acestui program este clasificarea imperfecțiunilor de suprafață ale oțelului laminat.
+
 Acest proiect este o aplicație de viziune artificială (Computer Vision) scrisă în Python, care antrenează o rețea neuronală convoluțională (CNN) folosind **TensorFlow/Keras** pentru a detecta și clasifica automat 6 tipuri de defecte ale suprafețelor metalice. Proiectul include atât pipeline-ul de antrenare și evaluare a modelului, cât și o interfață grafică (GUI) realizată cu **Tkinter** pentru testarea rapidă a imaginilor noi.
+
+Dataset-ul utilizat pentru antrenarea si validarea modelului: [NEU Surface Defect Database](https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database) pe Kaggle.
+
+---
 
 # Declarație privind utilizarea Inteligenței Artificiale
 În dezvoltarea acestui proiect au fost utilizate instrumente de Inteligență Artificială generativă pentru:
