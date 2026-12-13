@@ -1,6 +1,6 @@
 # Cuvant înainte
 Acest proiect a fost realizat pentru laboratorul de Rețele Neuronale și Logică Fuzzy la [FACE](https://ace.ucv.ro/)
-![PLACEHOLDER_IMAGE]((https://ace.ucv.ro/images/header/logo_ace.png))        
+![PLACEHOLDER_IMAGE](https://ace.ucv.ro/images/header/logo_ace.png)        
 # Descriere           
 Scopul acestui program este clasificarea imperfecțiunilor de suprafață ale oțelului laminat.
 
